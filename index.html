@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Speaking for Affiliate Marketer - eCourse + eBook</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    
+    .btn-primary {
+      @apply bg-zinc-900 text-white hover:bg-zinc-800 px-8 py-4 rounded-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5;
+    }
+    .btn-outline {
+      @apply border border-zinc-300 text-zinc-900 hover:bg-zinc-50 px-8 py-4 rounded-lg font-semibold transition-all duration-300;
+    }
+    .card {
+      @apply bg-white border border-zinc-200 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300;
+    }
+    
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up { animation: fadeUp 0.6s ease-out forwards; }
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+    
+    .gradient-text {
+      background: linear-gradient(135deg, #18181b 0%, #52525b 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body class="bg-white text-zinc-900 antialiased">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-white/80 backdrop-blur-md border-b border-zinc-100 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="font-bold text-xl">SpeakAffiliate<span class="text-zinc-500">.id</span></div>
+      <a href="#checkout" class="btn-primary py-2.5 px-6 text-sm">Dapatkan Akses</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="pt-32 pb-20 px-6">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8">
+        <div class="inline-flex items-center gap-2 bg-zinc-100 px-4 py-2 rounded-full text-sm font-medium animate-fade-up">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          eBook + eCourse Bundle
+        </div>
+        <h1 class="text-5xl lg:text-6xl font-extrabold leading-tight animate-fade-up delay-100">
+          Ngomong <span class="gradient-text">Percaya Diri</span><br>Closing Makin Tinggi
+        </h1>
+        <p class="text-lg text-zinc-600 leading-relaxed animate-fade-up delay-200">
+          Kuasai public speaking khusus untuk affiliate marketer. Belajar cara presentasi produk, live, dan bikin konten yang bikin audiens langsung checkout.
+        </p>
+        <div class="flex flex-wrap gap-4 animate-fade-up delay-300">
+          <a href="#checkout" class="btn-primary">Mulai Belajar - Rp 149.000</a>
+          <a href="#kurikulum" class="btn-outline">Lihat Materi</a>
+        </div>
+        <div class="flex items-center gap-6 pt-4 text-sm text-zinc-500">
+          <div class="flex items-center gap-2">
+            <i data-lucide="users" class="w-4 h-4"></i>
+            2.340+ Affiliate Marketer
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="star" class="w-4 h-4 fill-yellow-400 text-yellow-400"></i>
+            4.9/5 Rating
+          </div>
+        </div>
+      </div>
+      <div class="relative animate-fade-up delay-200">
+        <div class="absolute -inset-4 bg-gradient-to-r from-zinc-100 to-zinc-50 rounded-3xl blur-2xl"></div>
+        <img src="https://images.unsplash.com/photo-1560439514-4e9645039924?q=80&w=2070" 
+             alt="Public Speaking for Affiliate Marketer" 
+             class="relative rounded-2xl shadow-2xl w-full object-cover aspect-[4/5]">
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown Timer -->
+  <section class="py-8 px-6 bg-zinc-900 text-white">
+    <div class="max-w-4xl mx-auto text-center space-y-4">
+      <div class="flex items-center justify-center gap-2 text-sm font-medium">
+        <i data-lucide="alarm-clock" class="w-4 h-4"></i>
+        Promo Launching Berakhir Dalam:
+      </div>
+      <div id="countdown" class="flex justify-center gap-4 md:gap-8 text-center">
+        <div>
+          <div id="days" class="text-3xl md:text-4xl font-bold">00</div>
+          <div class="text-xs text-zinc-400">Hari</div>
+        </div>
+        <div class="text-3xl md:text-4xl font-bold">:</div>
+        <div>
+          <div id="hours" class="text-3xl md:text-4xl font-bold">00</div>
+          <div class="text-xs text-zinc-400">Jam</div>
+        </div>
+        <div class="text-3xl md:text-4xl font-bold">:</div>
+        <div>
+          <div id="minutes" class="text-3xl md:text-4xl font-bold">00</div>
+          <div class="text-xs text-zinc-400">Menit</div>
+        </div>
+        <div class="text-3xl md:text-4xl font-bold">:</div>
+        <div>
+          <div id="seconds" class="text-3xl md:text-4xl font-bold">00</div>
+          <div class="text-xs text-zinc-400">Detik</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="py-20 px-6 bg-zinc-50">
+    <div class="max-w-4xl mx-auto text-center space-y-6">
+      <h2 class="text-3xl lg:text-4xl font-bold">Pernah ngalamin ini pas jualan?</h2>
+      <div class="grid md:grid-cols-3 gap-6 pt-8 text-left">
+        <div class="card p-6">
+          <i data-lucide="mic-off" class="w-8 h-8 mb-4 text-zinc-700"></i>
+          <h3 class="font-semibold mb-2">Grogi Pas Live</h3>
+          <p class="text-zinc-600 text-sm">Lidah kaku, blank, viewers langsung kabur.</p>
+        </div>
+        <div class="card p-6">
+          <i data-lucide="message-circle-x" class="w-8 h-8 mb-4 text-zinc-700"></i>
+          <h3 class="font-semibold mb-2">Konten Sepi Komentar</h3>
+          <p class="text-zinc-600 text-sm">Susah bikin hook yang bikin orang nonton sampai habis.</p>
+        </div>
+        <div class="card p-6">
+          <i data-lucide="trending-down" class="w-8 h-8 mb-4 text-zinc-700"></i>
+          <h3 class="font-semibold mb-2">Closing Tipis</h3>
+          <p class="text-zinc-600 text-sm">Udah jelasin panjang, tapi yang checkout dikit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kurikulum -->
+  <section id="kurikulum" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 space-y-4">
+        <h2 class="text-3xl lg:text-4xl font-bold">Yang Akan Kamu Pelajari</h2>
+        <p class="text-zinc-600 max-w-2xl mx-auto">Materi step-by-step yang langsung bisa dipraktekkan buat naikin penjualan affiliate</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="card p-8 space-y-4">
+          <div class="w-12 h-12 bg-zinc-900 text-white rounded-xl flex items-center justify-center font-bold">01</div>
+          <h3 class="text-xl font-semibold">Fondasi Mental Public Speaking</h3>
+          <p class="text-zinc-600">Atasi grogi, bangun percaya diri, dan teknik vokal untuk affiliate marketer.</p>
+        </div>
+        <div class="card p-8 space-y-4">
+          <div class="w-12 h-12 bg-zinc-900 text-white rounded-xl flex items-center justify-center font-bold">02</div>
+          <h3 class="text-xl font-semibold">Script Closing Affiliate</h3>
+          <p class="text-zinc-600">Framework AIDA + PAS khusus live & video jualan. Tinggal contek.</p>
+        </div>
+        <div class="card p-8 space-y-4">
+          <div class="w-12 h-12 bg-zinc-900 text-white rounded-xl flex items-center justify-center font-bold">03</div>
+          <h3 class="text-xl font-semibold">Live Selling Masterclass</h3>
+          <p class="text-zinc-600">Cara handle audiens, jawab objection, dan teknik upsell pas live.</p>
+        </div>
+        <div class="card p-8 space-y-4">
+          <div class="w-12 h-12 bg-zinc-900 text-white rounded-xl flex items-center justify-center font-bold">04</div>
+          <h3 class="text-xl font-semibold">Content Hook Formula</h3>
+          <p class="text-zinc-600">3 detik pertama yang bikin orang stop scroll. Template siap pakai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimoni dengan Foto -->
+  <section class="py-20 px-6 bg-zinc-50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12">Kata Mereka yang Udah Join</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card p-6 space-y-4">
+          <div class="flex items-center gap-4">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1961" 
+                 alt="Rina" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <div class="font-semibold">Rina</div>
+              <div class="text-sm text-zinc-500">Affiliate Shopee</div>
+            </div>
+          </div>
+          <div class="flex gap-1 text-yellow-400">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-zinc-600">"Dari omset 2jt jadi 18jt/bulan setelah terapin teknik live dari sini. Gila sih."</p>
+        </div>
+        <div class="card p-6 space-y-4">
+          <div class="flex items-center gap-4">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974" 
+                 alt="Dimas" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <div class="font-semibold">Dimas</div>
+              <div class="text-sm text-zinc-500">TikTok Affiliate</div>
+            </div>
+          </div>
+          <div class="flex gap-1 text-yellow-400">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-zinc-600">"Scriptnya daging semua. Nggak perlu mikir lagi mau ngomong apa pas live."</p>
+        </div>
+        <div class="card p-6 space-y-4">
+          <div class="flex items-center gap-4">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=2070" 
+                 alt="Sari" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <div class="font-semibold">Sari</div>
+              <div class="text-sm text-zinc-500">Affiliate Produk Digital</div>
+            </div>
+          </div>
+          <div class="flex gap-1 text-yellow-400">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-zinc-600">"Biasanya viewers 20 orang. Sekarang stabil 200+ dan closing rate naik 3x."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 px-6">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12">Pertanyaan yang Sering Ditanya</h2>
+      <div class="space-y-4">
+        <details class="card p-6 group">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold">
+            Cocok nggak buat pemula yang belum pernah live?
+            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform group-open:rotate-180"></i>
+          </summary>
+          <p class="text-zinc-600 mt-4">Cocok banget. Modul pertama khusus bahas cara ngilangin grogi dan bangun fondasi dari nol. Banyak member yang mulai dari nggak pede ngomong.</p>
+        </details>
+        <details class="card p-6 group">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold">
+            Materinya dalam bentuk apa?
+            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform group-open:rotate-180"></i>
+          </summary>
+          <p class="text-zinc-600 mt-4">Video eCourse 4+ jam yang bisa ditonton kapan aja + eBook PDF 85 halaman + template script. Semua bisa diakses lewat member area.</p>
+        </details>
+        <details class="card p-6 group">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold">
+            Kalau nggak cocok ada garansi?
+            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform group-open:rotate-180"></i>
+          </summary>
+          <p class="text-zinc-600 mt-4">Ada garansi 30 hari uang kembali tanpa ribet. Kalau udah nonton semua materi dan terapin tapi nggak ada hasil, tinggal chat admin.</p>
+        </details>
+        <details class="card p-6 group">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold">
+            Update materi bayar lagi nggak?
+            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform group-open:rotate-180"></i>
+          </summary>
+          <p class="text-zinc-600 mt-4">Nggak. Sekali bayar dapat akses seumur hidup termasuk semua update materi ke depannya.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="checkout" class="py-20 px-6 bg-zinc-50">
+    <div class="max-w-2xl mx-auto">
+      <div class="card p-10 text-center space-y-8 border-2 border-zinc-900">
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 bg-zinc-900 text-white px-4 py-1.5 rounded-full text-sm font-medium">
+            <i data-lucide="zap" class="w-4 h-4"></i>
+            Promo Launching
+          </div>
+          <h2 class="text-3xl font-bold pt-2">Akses Seumur Hidup</h2>
+          <p class="text-zinc-600">Sekali bayar, update materi gratis selamanya</p>
+        </div>
+        
+        <div class="space-y-2">
+          <div class="text-zinc-400 line-through text-xl">Rp 499.000</div>
+          <div class="text-5xl font-extrabold">Rp 149.000</div>
+          <p class="text-sm text-zinc-500">Harga naik jadi 299rb setelah timer habis</p>
+        </div>
+
+        <div class="space-y-3 text-left">
+          <div class="flex items-center gap-3">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-600"></i>
+            <span>eCourse 4+ Jam HD Video</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-600"></i>
+            <span>eBook 85 Halaman PDF</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-600"></i>
+            <span>50+ Template Script Siap Pakai</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-600"></i>
+            <span>Akses Grup Mentoring Telegram</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-600"></i>
+            <span>Sertifikat Digital</span>
+          </div>
+        </div>
+
+        <a href="#" class="btn-primary w-full block text-center text-lg">
+          Ya, Saya Mau Jago Ngomong & Closing
+        </a>
+        
+        <div class="flex items-center justify-center gap-2 text-sm text-zinc-500">
+          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          Garansi 30 Hari Uang Kembali
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-zinc-100">
+    <div class="max-w-6xl mx-auto text-center text-sm text-zinc-500">
+      <p>© 2026 SpeakAffiliate.id. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    
+    // Countdown Timer - Set ke 48 jam dari sekarang
+    const countDownDate = new Date().getTime() + 48 * 60 * 60 * 1000;
+    
+    const x = setInterval(function() {
+      const now = new Date().getTime();
+      const distance = countDownDate - now;
+      
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      
+      document.getElementById("days").innerHTML = String(days).padStart(2, '0');
+      document.getElementById("hours").innerHTML = String(hours).padStart(2, '0');
+      document.getElementById("minutes").innerHTML = String(minutes).padStart(2, '0');
+      document.getElementById("seconds").innerHTML = String(seconds).padStart(2, '0');
+      
+      if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("countdown").innerHTML = "PROMO BERAKHIR";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
